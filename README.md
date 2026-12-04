@@ -11,6 +11,7 @@ Plain HTML + CSS: no framework, no build step, no analytics. Everything in `main
 /games/<slug>/            one page per game
 /privacy/                 index of per-game privacy policies
 /privacy/<slug>/          one privacy policy per game
+/snugly/privacy/          Snugly privacy policy (exception to the /privacy/<slug>/ pattern; linked in every footer)
 /terms/                   terms of use
 /app-ads.txt              ad-network authorized sellers (root, plain text)
 /assets/style.css         the only stylesheet
