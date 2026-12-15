@@ -23,7 +23,7 @@
 
   <main class="wrap prose">
     <h1>Privacy Policy — Belt Boss: Idle Factory Tycoon</h1>
-    <p class="muted"><strong>Effective date:</strong> December 15, 2026<br>
+    <p class="muted"><strong>Effective date:</strong> December 16, 2026<br>
       <strong>App:</strong> Belt Boss: Idle Factory Tycoon (Android, package <code>com.pixeldunegames.beltboss</code>)</p>
 
     <p>This policy explains how Belt Boss: Idle Factory Tycoon (the "Game") treats your information. The Game is published by <strong>Pixel Dune Games</strong>, owned and operated by ALMUTAIRI, ABDULAZIZ NASSER N, Dammam, Saudi Arabia ("we", "us").</p>
@@ -32,36 +32,80 @@
       <strong>Contents</strong>
       <ol>
         <li><a href="#summary">Summary</a></li>
+        <li><a href="#collected">Data collected and why</a></li>
+        <li><a href="#third-parties">Third-party services</a></li>
         <li><a href="#progress">Game progress on your device</a></li>
+        <li><a href="#purchases">In-app purchases</a></li>
         <li><a href="#permissions">Permissions</a></li>
         <li><a href="#children">Children</a></li>
+        <li><a href="#retention">Retention and deletion</a></li>
+        <li><a href="#security">Security</a></li>
         <li><a href="#changes">Changes to this policy</a></li>
         <li><a href="#contact">Contact</a></li>
       </ol>
     </nav>
 
     <h2 id="summary">1. Summary</h2>
-    <p>The current version of the Game <strong>does not collect, share or send any personal data</strong>.</p>
     <ul>
-      <li><strong>No ads.</strong> The Game shows no ads and contains no advertising SDK.</li>
-      <li><strong>No analytics.</strong> The Game contains no analytics or crash-reporting service.</li>
-      <li><strong>No accounts.</strong> There is no sign-in, and we do not ask for your name, email or any other personal information.</li>
+      <li><strong>No ads.</strong> The Game shows no ads and contains no advertising SDK. It does not collect your advertising ID.</li>
+      <li><strong>No accounts.</strong> There is no sign-in, and the Game does not ask for your name, email or phone number.</li>
+      <li><strong>Analytics and crash reports.</strong> Starting with version 1.0, the Game uses Google Analytics for Firebase and Firebase Crashlytics to understand how the Game is played and to fix crashes. Earlier versions do not contain them and collect nothing.</li>
+      <li><strong>Optional purchases.</strong> Starting with version 1.0, you can buy items in the Game through Google Play. The Game can be played fully without buying anything.</li>
+      <li>We do not sell your data.</li>
     </ul>
 
-    <h2 id="progress">2. Game progress on your device</h2>
-    <p>Your game progress and settings (such as language and sound) are stored locally on your device. We do not receive them. You can delete them at any time by clearing the Game's data in Android settings or by uninstalling the Game.</p>
+    <h2 id="collected">2. Data collected and why</h2>
+    <table>
+      <thead><tr><th>Data</th><th>Collected by</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>Game events (for example: tutorial finished, a factory or line opened, a level reached, gems used, a setting changed), sessions and screens</td><td>Google Analytics for Firebase</td><td>Understand how the Game is played, balance it and improve it</td></tr>
+        <tr><td>App-instance and installation identifiers: random numbers created for this installation, not your name, account or advertising ID</td><td>Google Analytics for Firebase, Firebase Crashlytics</td><td>Count players and crashes without knowing who you are</td></tr>
+        <tr><td>Device and app information (for example: device model, Android version, language, app version)</td><td>Google Analytics for Firebase, Firebase Crashlytics</td><td>Analytics; find problems that only happen on some devices</td></tr>
+        <tr><td>Approximate location (country or city), which Google derives from a masked IP address. The Game never asks for your precise location</td><td>Google Analytics for Firebase</td><td>See in which countries the Game is played</td></tr>
+        <tr><td>Crash reports: where in the Game it crashed and the state of the Game and device at that moment</td><td>Firebase Crashlytics</td><td>Find and fix crashes</td></tr>
+        <tr><td>Purchase records (product, price and time; never your payment details)</td><td>Google Play, Google Analytics for Firebase</td><td>Deliver and restore purchases; understand which items are useful</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="third-parties">3. Third-party services</h2>
+    <p>These services process data for us under their own privacy policies:</p>
+    <table>
+      <thead><tr><th>Service</th><th>Role</th><th>Privacy policy</th></tr></thead>
+      <tbody>
+        <tr><td>Google Analytics for Firebase (Google)</td><td>Analytics</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a> · <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></td></tr>
+        <tr><td>Firebase Crashlytics (Google)</td><td>Crash reports</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a></td></tr>
+        <tr><td>Google Play (Google)</td><td>In-app purchases</td><td><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a> · <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="progress">4. Game progress on your device</h2>
+    <p>Your game progress and settings (such as language, sound and vibration) are stored locally on your device. We do not receive them. You can delete them at any time by clearing the Game's data in Android settings or by uninstalling the Game.</p>
     <p>If you have turned on Android's own backup feature, Android may include the Game's saved data in the backup in your Google account. We have no access to that backup.</p>
 
-    <h2 id="permissions">3. Permissions</h2>
-    <p>The only Android permission the Game lists is <em>Internet</em>. It is added by the game engine's build tools. The current version of the Game does not use it to send any data.</p>
+    <h2 id="purchases">5. In-app purchases</h2>
+    <p>Payments are handled by Google Play. We never see or store your card or bank details. The Game keeps the purchase number on your device so that each purchase is delivered exactly once. Permanent purchases can be restored in <em>Settings → Restore purchases</em>.</p>
 
-    <h2 id="children">4. Children</h2>
-    <p>The Game is <strong>not directed at children under 13</strong>.</p>
+    <h2 id="permissions">6. Permissions</h2>
+    <ul>
+      <li><em>Internet</em> and <em>network state</em>: for the shop, analytics and crash reports.</li>
+      <li><em>Google Play billing</em>: for in-app purchases.</li>
+      <li><em>Vibration</em>: short vibrations in the Game. You can turn them off in Settings.</li>
+    </ul>
+    <p>The Game does not use your location permission, contacts, camera, microphone or files.</p>
 
-    <h2 id="changes">5. Changes to this policy</h2>
-    <p>We will update this policy and the Game's data disclosures on the store listing <strong>before</strong> we add ads or analytics to the Game. The updated version will be posted on this page with a new effective date.</p>
+    <h2 id="children">7. Children</h2>
+    <p>The Game is <strong>not directed at children under 13</strong>. If you believe a child has used the Game, contact us and we will help delete related data.</p>
 
-    <h2 id="contact">6. Contact</h2>
+    <h2 id="retention">8. Retention and deletion</h2>
+    <p>Firebase Crashlytics keeps crash reports and their identifiers for 90 days before it starts to delete them. Google Analytics keeps event data for the limited period set in our Google Analytics account. Uninstalling the Game deletes the progress and identifiers stored on your device. To ask for access or deletion, write to the address below.</p>
+
+    <h2 id="security">9. Security</h2>
+    <p>Data is sent over encrypted connections (HTTPS/TLS). Google may process it outside your country.</p>
+
+    <h2 id="changes">10. Changes to this policy</h2>
+    <p>We will update this policy and the Game's data disclosures on the store listing <strong>before</strong> we add ads or new data collection to the Game. The updated version will be posted on this page with a new effective date.</p>
+
+    <h2 id="contact">11. Contact</h2>
     <p>If you have any questions about this policy, contact us:</p>
     <p>Pixel Dune Games (ALMUTAIRI, ABDULAZIZ NASSER N)<br>
       Dammam, Saudi Arabia<br>
