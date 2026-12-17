@@ -23,7 +23,7 @@
 
   <main class="wrap prose">
     <h1>Privacy Policy — Belt Boss: Idle Factory Tycoon</h1>
-    <p class="muted"><strong>Effective date:</strong> December 16, 2026<br>
+    <p class="muted"><strong>Effective date:</strong> December 17, 2026<br>
       <strong>App:</strong> Belt Boss: Idle Factory Tycoon (Android, package <code>com.pixeldunegames.beltboss</code>)</p>
 
     <p>This policy explains how Belt Boss: Idle Factory Tycoon (the "Game") treats your information. The Game is published by <strong>Pixel Dune Games</strong>, owned and operated by ALMUTAIRI, ABDULAZIZ NASSER N, Dammam, Saudi Arabia ("we", "us").</p>
@@ -34,6 +34,7 @@
         <li><a href="#summary">Summary</a></li>
         <li><a href="#collected">Data collected and why</a></li>
         <li><a href="#third-parties">Third-party services</a></li>
+        <li><a href="#choices">Ads, consent and your choices</a></li>
         <li><a href="#progress">Game progress on your device</a></li>
         <li><a href="#purchases">In-app purchases</a></li>
         <li><a href="#permissions">Permissions</a></li>
@@ -47,11 +48,11 @@
 
     <h2 id="summary">1. Summary</h2>
     <ul>
-      <li><strong>No ads.</strong> The Game shows no ads and contains no advertising SDK. It does not collect your advertising ID.</li>
+      <li><strong>Optional video ads.</strong> Starting with version 1.0, the Game contains Unity LevelPlay (ironSource) and its ad networks. The Game shows an ad only when you tap a button to watch a video for a reward. There are no banners and no ads that interrupt the Game. We can switch ads on or off remotely. Version 0.1 contains no ads.</li>
       <li><strong>No accounts.</strong> There is no sign-in, and the Game does not ask for your name, email or phone number.</li>
-      <li><strong>Analytics and crash reports.</strong> Starting with version 1.0, the Game uses Google Analytics for Firebase and Firebase Crashlytics to understand how the Game is played and to fix crashes. Earlier versions do not contain them and collect nothing.</li>
+      <li><strong>Analytics and crash reports.</strong> Starting with version 1.0, the Game uses Google Analytics for Firebase and Firebase Crashlytics to understand how the Game is played and to fix crashes. Version 0.1 does not contain them and collects nothing.</li>
       <li><strong>Optional purchases.</strong> Starting with version 1.0, you can buy items in the Game through Google Play. The Game can be played fully without buying anything.</li>
-      <li>We do not sell your data.</li>
+      <li>We do not sell your data for money. When ads are on, ad networks receive the data described below.</li>
     </ul>
 
     <h2 id="collected">2. Data collected and why</h2>
@@ -59,53 +60,73 @@
       <thead><tr><th>Data</th><th>Collected by</th><th>Purpose</th></tr></thead>
       <tbody>
         <tr><td>Game events (for example: tutorial finished, a factory or line opened, a level reached, gems used, a setting changed), sessions and screens</td><td>Google Analytics for Firebase</td><td>Understand how the Game is played, balance it and improve it</td></tr>
-        <tr><td>App-instance and installation identifiers: random numbers created for this installation, not your name, account or advertising ID</td><td>Google Analytics for Firebase, Firebase Crashlytics</td><td>Count players and crashes without knowing who you are</td></tr>
-        <tr><td>Device and app information (for example: device model, Android version, language, app version)</td><td>Google Analytics for Firebase, Firebase Crashlytics</td><td>Analytics; find problems that only happen on some devices</td></tr>
-        <tr><td>Approximate location (country or city), which Google derives from a masked IP address. The Game never asks for your precise location</td><td>Google Analytics for Firebase</td><td>See in which countries the Game is played</td></tr>
+        <tr><td>App-instance and installation identifiers: random numbers created for this installation, not your name or account</td><td>Google Analytics for Firebase, Firebase Crashlytics</td><td>Count players and crashes without knowing who you are</td></tr>
+        <tr><td>Advertising ID (a number on your device that you can reset or delete)</td><td>Google Analytics for Firebase; when ads are on, also Unity LevelPlay (ironSource) and its ad networks</td><td>Show and measure ads, limit repeated ads, prevent ad fraud, measure how players find the Game</td></tr>
+        <tr><td>Ad interactions (which video was offered, watched or closed, and what it earned)</td><td>Unity LevelPlay (ironSource) and its ad networks, Google Analytics for Firebase</td><td>Give your reward, measure ads and ad revenue</td></tr>
+        <tr><td>Device and app information (for example: device model, Android version, language, app version)</td><td>Google Analytics for Firebase, Firebase Crashlytics; when ads are on, also Unity LevelPlay (ironSource) and its ad networks</td><td>Analytics; ads that work on your device; find problems that only happen on some devices</td></tr>
+        <tr><td>Approximate location (country or city), derived from your IP address. The Game never asks for your precise location</td><td>Google Analytics for Firebase; when ads are on, also Unity LevelPlay (ironSource) and its ad networks</td><td>See in which countries the Game is played; show ads for your region</td></tr>
         <tr><td>Crash reports: where in the Game it crashed and the state of the Game and device at that moment</td><td>Firebase Crashlytics</td><td>Find and fix crashes</td></tr>
         <tr><td>Purchase records (product, price and time; never your payment details)</td><td>Google Play, Google Analytics for Firebase</td><td>Deliver and restore purchases; understand which items are useful</td></tr>
       </tbody>
     </table>
 
     <h2 id="third-parties">3. Third-party services</h2>
-    <p>These services process data for us under their own privacy policies:</p>
+    <p>Each service processes data under its own privacy policy. The ad services work only while ads are switched on:</p>
     <table>
       <thead><tr><th>Service</th><th>Role</th><th>Privacy policy</th></tr></thead>
       <tbody>
         <tr><td>Google Analytics for Firebase (Google)</td><td>Analytics</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a> · <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></td></tr>
         <tr><td>Firebase Crashlytics (Google)</td><td>Crash reports</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a></td></tr>
         <tr><td>Google Play (Google)</td><td>In-app purchases</td><td><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a> · <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></td></tr>
+        <tr><td>Firebase Remote Config (Google)</td><td>Game settings, for example whether ads are on</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a></td></tr>
+        <tr><td>Unity LevelPlay (ironSource)</td><td>Ad mediation</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity Game Player &amp; App User Privacy Policy</a></td></tr>
+        <tr><td>Unity Ads</td><td>Ad network</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity Game Player &amp; App User Privacy Policy</a></td></tr>
+        <tr><td>Liftoff / Vungle</td><td>Ad network</td><td><a href="https://liftoff.ai/privacy-policy/" rel="noopener">Liftoff Privacy Policy</a></td></tr>
+        <tr><td>Moloco</td><td>Ad network</td><td><a href="https://www.moloco.com/terms-and-policies/privacy-portal" rel="noopener">Moloco Privacy Portal</a></td></tr>
+        <tr><td>InMobi</td><td>Ad network</td><td><a href="https://advertising.inmobi.com/privacy-policy" rel="noopener">InMobi Privacy Policy</a></td></tr>
+        <tr><td>BIGO Ads</td><td>Ad network</td><td><a href="https://www.bigossp.com/agreement/privacyPolicy" rel="noopener">BIGO Ads Privacy Policy</a></td></tr>
+        <tr><td>DT Exchange (Digital Turbine)</td><td>Ad network</td><td><a href="https://www.digitalturbine.com/legal/privacy-policy" rel="noopener">Digital Turbine Privacy Policy</a></td></tr>
+        <tr><td>Chartboost</td><td>Ad network</td><td><a href="https://answers.chartboost.com/en-us/articles/200780269" rel="noopener">Chartboost Privacy Policy</a></td></tr>
       </tbody>
     </table>
 
-    <h2 id="progress">4. Game progress on your device</h2>
+    <h2 id="choices">4. Ads, consent and your choices</h2>
+    <ul>
+      <li><strong>Watching is your choice.</strong> A video starts only after you tap a button that offers a reward for it. The Game can be played fully without watching any.</li>
+      <li><strong>European Economic Area, United Kingdom and Switzerland:</strong> the Game asks for your privacy choice on first launch, before any ad service starts. If you choose <em>No thanks</em>, ads are not personalized and analytics storage stays off. Change it anytime in <em>Settings → Privacy choices</em>.</li>
+      <li><strong>Advertising ID, everywhere:</strong> you can reset or delete it in your device settings. On Android 12 and later: <em>Settings → Privacy → Ads → Delete advertising ID</em> (on some devices <em>Settings → Google → Ads</em>).</li>
+      <li><strong>US state privacy laws (e.g. CCPA/CPRA):</strong> we do not sell personal information for money. You can stop sharing for targeted advertising by deleting the advertising ID as above, or by contacting us.</li>
+    </ul>
+
+    <h2 id="progress">5. Game progress on your device</h2>
     <p>Your game progress and settings (such as language, sound and vibration) are stored locally on your device. We do not receive them. You can delete them at any time by clearing the Game's data in Android settings or by uninstalling the Game.</p>
     <p>If you have turned on Android's own backup feature, Android may include the Game's saved data in the backup in your Google account. We have no access to that backup.</p>
 
-    <h2 id="purchases">5. In-app purchases</h2>
+    <h2 id="purchases">6. In-app purchases</h2>
     <p>Payments are handled by Google Play. We never see or store your card or bank details. The Game keeps the purchase number on your device so that each purchase is delivered exactly once. Permanent purchases can be restored in <em>Settings → Restore purchases</em>.</p>
 
-    <h2 id="permissions">6. Permissions</h2>
+    <h2 id="permissions">7. Permissions</h2>
     <ul>
-      <li><em>Internet</em> and <em>network state</em>: for the shop, analytics and crash reports.</li>
+      <li><em>Internet</em> and <em>network state</em>: for the shop, ads, analytics and crash reports.</li>
+      <li><em>Advertising ID</em>: for ads and analytics, see section 4.</li>
       <li><em>Google Play billing</em>: for in-app purchases.</li>
       <li><em>Vibration</em>: short vibrations in the Game. You can turn them off in Settings.</li>
     </ul>
     <p>The Game does not use your location permission, contacts, camera, microphone or files.</p>
 
-    <h2 id="children">7. Children</h2>
+    <h2 id="children">8. Children</h2>
     <p>The Game is <strong>not directed at children under 13</strong>. If you believe a child has used the Game, contact us and we will help delete related data.</p>
 
-    <h2 id="retention">8. Retention and deletion</h2>
-    <p>Firebase Crashlytics keeps crash reports and their identifiers for 90 days before it starts to delete them. Google Analytics keeps event data for the limited period set in our Google Analytics account. Uninstalling the Game deletes the progress and identifiers stored on your device. To ask for access or deletion, write to the address below.</p>
+    <h2 id="retention">9. Retention and deletion</h2>
+    <p>Firebase Crashlytics keeps crash reports and their identifiers for 90 days before it starts to delete them. Google Analytics keeps event data for the limited period set in our Google Analytics account. Uninstalling the Game deletes the progress and identifiers stored on your device. Ad networks keep data under their own policies, linked in section 3. To ask for access or deletion, write to the address below.</p>
 
-    <h2 id="security">9. Security</h2>
-    <p>Data is sent over encrypted connections (HTTPS/TLS). Google may process it outside your country.</p>
+    <h2 id="security">10. Security</h2>
+    <p>Data is sent over encrypted connections (HTTPS/TLS). Google and the ad networks may process it outside your country.</p>
 
-    <h2 id="changes">10. Changes to this policy</h2>
-    <p>We will update this policy and the Game's data disclosures on the store listing <strong>before</strong> we add ads or new data collection to the Game. The updated version will be posted on this page with a new effective date.</p>
+    <h2 id="changes">11. Changes to this policy</h2>
+    <p>We will update this policy and the Game's data disclosures on the store listing <strong>before</strong> we add new data collection to the Game. The updated version will be posted on this page with a new effective date.</p>
 
-    <h2 id="contact">11. Contact</h2>
+    <h2 id="contact">12. Contact</h2>
     <p>If you have any questions about this policy, contact us:</p>
     <p>Pixel Dune Games (ALMUTAIRI, ABDULAZIZ NASSER N)<br>
       Dammam, Saudi Arabia<br>
