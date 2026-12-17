@@ -23,7 +23,7 @@
 
   <main class="wrap prose">
     <h1>Privacy Policy — Snugly: Tidy &amp; Organize ASMR</h1>
-    <p class="muted"><strong>Effective date:</strong> December 4, 2026<br>
+    <p class="muted"><strong>Effective date:</strong> December 18, 2026 (analytics, crash reports and reminders from version 1.1.0)<br>
       <strong>App:</strong> Snugly: Tidy &amp; Organize ASMR (Android, package <code>com.pixeldunegames.snugly</code>)</p>
 
     <p>This policy explains what information is handled when you play Snugly: Tidy &amp; Organize ASMR (the "Game"). The Game is published by <strong>Pixel Dune Games</strong>, owned and operated by ALMUTAIRI, ABDULAZIZ NASSER N, Dammam, Saudi Arabia ("we", "us").</p>
@@ -32,7 +32,7 @@
       <strong>Contents</strong>
       <ol>
         <li><a href="#summary">Summary</a></li>
-        <li><a href="#we-collect">Information we collect</a></li>
+        <li><a href="#we-collect">Data collected and why</a></li>
         <li><a href="#ads">Advertising partners</a></li>
         <li><a href="#purchases">In-app purchases</a></li>
         <li><a href="#local-data">Save data on your device</a></li>
@@ -47,14 +47,27 @@
     <h2 id="summary">1. Summary</h2>
     <ul>
       <li>The Game has <strong>no account system</strong> and no sign-in.</li>
-      <li><strong>We do not collect personal data</strong> ourselves. We do not ask for your name, email, phone number, contacts, photos or precise location, and we do not run our own servers that receive data from the Game.</li>
+      <li>We do not ask for your name, email, phone number, contacts, photos or precise location, and we do not run our own servers that receive data from the Game.</li>
+      <li><strong>Analytics and crash reports.</strong> Starting with version 1.1.0, the Game uses Google Analytics for Firebase to understand how it is played, and Firebase Crashlytics to find and fix crashes (see <a href="#we-collect">section 2</a>).</li>
+      <li><strong>Optional reminders.</strong> Starting with version 1.1.0, the Game can remind you, for example when your daily reward is ready, and only if you agree. Your device creates the reminders; we do not send them from a server.</li>
       <li>The Game shows ads through third-party advertising partners. Those partners may automatically collect certain device information, described in <a href="#ads">section 3</a>.</li>
       <li>In-app purchases are handled by Google Play. We never see your payment details.</li>
       <li>Your game progress is stored only on your device.</li>
     </ul>
 
-    <h2 id="we-collect">2. Information we collect</h2>
-    <p>Pixel Dune Games does not collect, store or sell personal data from the Game. If you email us, we receive your email address and whatever you choose to include in your message, and we use it only to reply to you.</p>
+    <h2 id="we-collect">2. Data collected and why</h2>
+    <table>
+      <thead><tr><th>Data</th><th>Collected by</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Advertising ID and other device or SDK identifiers</td><td>Unity LevelPlay and its ad networks (<a href="#ads">section 3</a>)</td><td>Show, measure and limit ads; prevent fraud</td></tr>
+        <tr><td>A random app instance ID, device model, operating system, language and approximate location based on IP address (country or region)</td><td>Google Analytics for Firebase (from version 1.1.0); ad networks</td><td>Understand how the Game is played and improve it; measure ads</td></tr>
+        <tr><td>In-game events (for example levels started and finished, the tutorial, hints used, the shop opened, ads offered and watched, and ad revenue)</td><td>Google Analytics for Firebase (from version 1.1.0); ad networks (ad interactions)</td><td>Improve the Game's difficulty and design; measure ads</td></tr>
+        <tr><td>Crash reports: where in the Game it crashed, the state of the Game and device at that moment, and a random installation ID</td><td>Firebase Crashlytics (from version 1.1.0)</td><td>Find and fix crashes</td></tr>
+        <tr><td>Purchase records (product and time; never your payment details)</td><td>Google Play Billing</td><td>Deliver and restore in-app purchases</td></tr>
+      </tbody>
+    </table>
+    <p>Google Analytics for Firebase does not collect the Advertising ID in this Game. Firebase Remote Config delivers game settings (for example how often ads may appear) to your device. If you email us, we receive your email address and whatever you choose to include in your message, and we use it only to reply to you. We do not sell your personal information.</p>
+    <p><strong>Reminders.</strong> The Game can remind you when your daily reward is ready or when you have not played for a few days. It asks first, inside the Game, and only then shows Android's permission prompt. Your device creates these reminders by itself, so no data leaves it for them. You can turn them off in the Game's Settings or in your device settings.</p>
 
     <h2 id="ads">3. Advertising partners</h2>
     <p>The Game is free and supported by ads. Ads are delivered through <strong>Unity LevelPlay</strong> mediation, which selects an ad from one of the ad networks below. To deliver, measure and limit ads, prevent fraud and fix problems, these partners may automatically collect:</p>
@@ -75,15 +88,17 @@
         <tr><td>Liftoff (Vungle)</td><td>Ad network</td><td><a href="https://liftoff.io/privacy-policy/" rel="noopener">liftoff.io/privacy-policy</a></td></tr>
         <tr><td>Mintegral</td><td>Ad network</td><td><a href="https://www.mintegral.com/en/privacy" rel="noopener">mintegral.com/en/privacy</a></td></tr>
         <tr><td>Moloco</td><td>Ad network</td><td><a href="https://www.moloco.com/terms-and-policies/privacy-portal" rel="noopener">moloco.com privacy portal</a></td></tr>
+        <tr><td>Google Analytics for Firebase (Google)</td><td>Analytics</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a></td></tr>
+        <tr><td>Firebase Crashlytics and Firebase Remote Config (Google)</td><td>Crash reports, game settings</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a></td></tr>
       </tbody>
     </table>
-    <p>Where the law requires consent for personalized advertising (for example in the EEA, the UK and Switzerland), personalized ads are shown only with your consent; otherwise non-personalized ads are shown. We do not sell your personal information. If you live in a US state that gives you the right to opt out of targeted advertising, you can do so using the Advertising ID settings in <a href="#choices">section 6</a> or by contacting us.</p>
+    <p>Where the law requires consent for personalized advertising (for example in the EEA, the UK and Switzerland), the Game asks before the first ad: personalized ads and analytics are used only with your consent; otherwise non-personalized ads are shown and analytics work in a limited, cookieless way. You can change your choice at any time in the Game under <em>Settings → Privacy choices</em>. Crash reports are always sent, whatever you choose, so that we can fix bugs. We do not sell your personal information. If you live in a US state that gives you the right to opt out of targeted advertising, you can do so using the Advertising ID settings in <a href="#choices">section 6</a> or by contacting us.</p>
 
     <h2 id="purchases">4. In-app purchases</h2>
     <p>Optional in-app purchases are processed entirely by <strong>Google Play</strong>. Google handles your payment details under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. We receive only a confirmation that a purchase was made so the Game can unlock the item; we never receive your card number, billing address or Google account details.</p>
 
     <h2 id="local-data">5. Save data on your device</h2>
-    <p>Your progress, settings and unlocked items are stored locally on your device. This save data is not sent to us. Uninstalling the Game or clearing its storage in Android settings deletes it permanently.</p>
+    <p>Your progress, settings (including your language), unlocked items, daily reward days, reminder times and your privacy choice are stored locally on your device. This save data is not sent to us. Uninstalling the Game or clearing its storage in Android settings deletes it permanently.</p>
 
     <h2 id="choices">6. Personalized ads and your Advertising ID</h2>
     <ul>
@@ -96,7 +111,7 @@
     <p>The Game is <strong>not directed at children under 13</strong>, and we do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information through the Game, contact us and we will take steps to delete it.</p>
 
     <h2 id="rights">8. Your rights</h2>
-    <p>Depending on where you live, you may have rights to access, correct or delete personal data, to object to processing and to withdraw consent. Because we do not hold personal data from the Game, requests about ad data are best made directly to the partners in <a href="#ads">section 3</a>; we are also happy to help — email us and we will respond within 30 days.</p>
+    <p>Depending on where you live, you may have rights to access, correct or delete personal data, to object to processing and to withdraw consent. Analytics and crash data are held for us by Google under random identifiers, not your name; requests about ad data are best made directly to the partners in <a href="#ads">section 3</a>. Email us for any request, including deletion of analytics data, and we will respond within 30 days. Firebase Crashlytics keeps crash reports for 90 days before it starts to delete them.</p>
 
     <h2 id="changes">9. Changes to this policy</h2>
     <p>We may update this policy, for example when we add or remove an advertising partner. The new version will be posted on this page with a new effective date.</p>
