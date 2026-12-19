@@ -1,5 +1,7 @@
 # app-ads.txt for pixeldunegames.com - Pixel Dune Games
 OWNERDOMAIN=pixeldunegames.com
+# Meta Audience Network (added 2026-12-20)
+facebook.com, 1429437232344074, RESELLER, c3e20eee3f780d68
 ironsrc.com, 707229, DIRECT
 freewheel.tv, 741650, RESELLER
 odeeo.io, 118848844, RESELLER, 36cfd73091d5c3fc
